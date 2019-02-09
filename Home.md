@@ -1,6 +1,6 @@
 Here are some `config.yaml` examples to get you started:
 
-- Multi-Chain Proxy with Burst Solo and BHD Solo
+### Multi-Chain Proxy with Burst Solo and BHD Solo
 
 ```bash
 listenAddr: '127.0.0.1:12345'
@@ -24,7 +24,7 @@ proxies:
 ```
 ---
 
-- Multi-Chain Proxy with Burst Solo and BHD HPool
+### Multi-Chain Proxy with Burst Solo and BHD HPool
 
 ```bash
 listenAddr: '127.0.0.1:12345'
@@ -50,7 +50,7 @@ proxies:
 ```
 ---
 
-- Multi-Chain Proxy with Burst Solo and BHD HDPool
+### Multi-Chain Proxy with Burst Solo and BHD HDPool
 
 ```bash
 listenAddr: '127.0.0.1:12345'
@@ -74,7 +74,7 @@ proxies:
 ```
 ---
 
-- Multi-Chain Proxy with Burst Pool and BHD Solo
+### Multi-Chain Proxy with Burst Pool and BHD Solo
 
 ```bash
 listenAddr: '127.0.0.1:12345'
@@ -96,7 +96,7 @@ proxies:
 ```
 ---
 
-- Multi-Chain Proxy with Burst Pool and BHD HDPool
+### Multi-Chain Proxy with Burst Pool and BHD HDPool
 
 ```bash
 listenAddr: '127.0.0.1:12345'
@@ -118,7 +118,7 @@ proxies:
 ```
 ---
 
-- Independant Proxies with Burst Pool and BHD HDPool
+### Independant Proxies with Burst Pool and BHD HDPool
 
 ```bash
 listenAddr: '127.0.0.1:12345'
