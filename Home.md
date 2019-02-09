@@ -1,6 +1,6 @@
 Here are some `config.yaml` examples to get you started:
 
-### Multi-Chain Proxy with Burst Solo and BHD Solo
+## 1. Multi-Chain Proxy with Burst Solo and BHD Solo
 
 ```bash
 listenAddr: '127.0.0.1:12345'
