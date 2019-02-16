@@ -22,7 +22,10 @@ C:\Users\<user>\.config\bhd-burst-proxy\config.yaml
 ```
 when using Windows.
 
-5. Edit the config file to your preferences, some example configs are located [here](https://github.com/felixbrucker/bhd-burst-proxy/wiki/Config-examples). This can be done using any Texteditor like Notepad when using Windows or `nano` when using Linux: `nano /home/<user>/.config/bhd-burst-proxy/config.yaml`
+5. Edit the config file to your preferences, some example configs are located [here](https://github.com/felixbrucker/bhd-burst-proxy/wiki/Config-examples). This can be done using any Texteditor like Notepad when using Windows or `nano` when using Linux:
+```
+nano /home/<user>/.config/bhd-burst-proxy/config.yaml
+```
 
 6. When done just start the proxy again and it will pick up your config:
 ```
