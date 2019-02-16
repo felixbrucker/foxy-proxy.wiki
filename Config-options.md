@@ -23,3 +23,4 @@ The config file currently consists of these config options:
       - `sendMiningSoftwareName`: When set to true send the mining software name as well on submit nonce requests.
       - `accountIdToTargetDL`: accountId -> targetDL (object), override the upstream-wide configured targetDL for specific account ids.
 - `listenAddr`: a string representation of the address and port the proxy should listen on (**required**)
+- `useMultiplePorts`: set this to `true` when using blago as blago doesn't support regular urls but only an address and a port
