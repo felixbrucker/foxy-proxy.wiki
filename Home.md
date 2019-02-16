@@ -1,5 +1,6 @@
 ## Welcome to the bhd-burst-proxy wiki!
 
+### [Getting started](https://github.com/felixbrucker/bhd-burst-proxy/wiki/Getting-started)
 ### [Config Examples](https://github.com/felixbrucker/bhd-burst-proxy/wiki/Config-examples)
 ### [Config Options](https://github.com/felixbrucker/bhd-burst-proxy/wiki/Config-options)
 ### [BHD wallet bugs and quirks](https://github.com/felixbrucker/bhd-burst-proxy/wiki/BHD-wallet-bugs-and-quirks)
