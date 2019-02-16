@@ -64,7 +64,7 @@ npm i -g pm2
 pm2 start bhd-burst-proxy
 ```
 
-3. Save the current running configuration a create a startup cmd:
+3. Save the current running configuration and create a startup cmd:
 ```
 pm2 save
 pm2 startup
