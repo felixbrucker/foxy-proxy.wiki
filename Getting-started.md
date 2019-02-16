@@ -31,3 +31,45 @@ nano /home/<user>/.config/bhd-burst-proxy/config.yaml
 ```
 bhd-burst-proxy
 ```
+
+### Starting the proxy on boot
+
+#### Windows
+<details><summary>click</summary><p>
+
+**!! The following steps will start the proxy on login, not boot !!**
+
+1. Create a .bat file which contains the following lines:
+```
+cls
+:start
+call bhd-burst-proxy
+goto start
+```
+
+2. Create a shortcut to that bat file and move it into `C:\Users\Felix\AppData\Roaming\Microsoft\Windows\Start Menu\Programs\Startup`
+
+</p></details>
+
+#### Linux
+<details><summary>click</summary><p>
+
+1. Install pm2:
+```
+npm i -g pm2
+```
+
+2. Start the proxy through pm2:
+```
+pm2 start bhd-burst-proxy
+```
+
+3. Save the current running configuration a create a startup cmd:
+```
+pm2 save
+pm2 startup
+```
+
+4. Depending on if you are `root` the `pm2 startup` command either runs directly or outputs a sudo command you will need to execute.
+
+</p></details>
