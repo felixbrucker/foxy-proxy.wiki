@@ -26,4 +26,4 @@ The config file currently consists of these config options:
 - `useMultiplePorts`: set this to `true` when using blago as blago doesn't support regular urls but only an address and a port
 - `webAuth`: Remove this config option to allow any user without authenticating to access the stats
   - `username`: The username to use for logging in
-  - `password`: The password to use for logging in, will be removed bythe proxy and replaced with a `passHash` value to never store your password in plain text.
+  - `password`: The password to use for logging in, will be removed by the proxy and replaced with a `passHash` value to never store your password in plain text.
