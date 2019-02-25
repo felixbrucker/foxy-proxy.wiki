@@ -27,3 +27,6 @@ The config file currently consists of these config options:
 - `webAuth`: Remove this config option to allow any user without authenticating to access the stats
   - `username`: The username to use for logging in
   - `password`: The password to use for logging in, will be removed by the proxy and replaced with a `passHash` value to never store your password in plain text.
+- `logLevel`: Can be one of the following values: `error`, `info`, `debug`. Defaults to `info`.
+- `logToFile`: Boolean, if set to `true` logs to `proxy.log` in the default log location (`<HOMEDIR>/.config/bhd-burst-proxy/logs`). Files are rotated once they reach 10MB and each day.
+- `logDir`: Override the default log directory with a custom one
