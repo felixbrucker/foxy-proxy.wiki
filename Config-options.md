@@ -14,7 +14,7 @@ The config file currently consists of these config options:
       - `targetDL`: Deadlines below this value will not be sent to the upstream (**required**)
       - `updateMiningInfoInterval`: Change the default 1000 msec update interval, value is in ms
       - `accountKey`: Add the supplied account key to miningInfo and nonceSubmission requests (**required** for bhd pools)
-      - `type`: Only used for hdpool as of now, set it to `'hdpool'` if the upstream is hdpool.
+      - `type`: Used to distinguish different upstream types. Valid values are `hdpool` and `burst-grpc`. If the upstream is hdpool, set it to `hdpool`. If the upstream is a burst wallet with the grpc v2 api set it to `burst-grpc`.
       - `accountIdToUrl`: accountId -> upstream url (object), override the default upstream url based on the accountId
       - `historicalRoundsToKeep`: By default keep 720 rounds of historical stats, overwrite here
       - `minerName`: Set a custom miner name
