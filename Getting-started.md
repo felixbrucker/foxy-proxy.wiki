@@ -73,3 +73,9 @@ pm2 startup
 4. Depending on if you are `root` the `pm2 startup` command either runs directly or outputs a sudo command you will need to execute.
 
 </p></details>
+
+## Optimizations
+
+### Configuring maxScanTime per miner
+
+If one operates multiple miner with different plot scanning times and wants to use dual mining it is crucial to configure the maxScanTime per miner so each miner starts lower prio blocks as soon as possible. This can be configured in scavenger only as it supports full url's. To do so, just append the preferred maxScanTime in seconds to the url, like so: http://localhost:12345/burst-bhd/25. That would result in that miner setting its maxScanTime to 25 seconds.
