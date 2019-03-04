@@ -1,5 +1,30 @@
 Here are some `config.yaml` examples to get you started:
 
+### Multi-Chain Proxy with Burst Solo (using v2 API) and BHD Solo
+
+```bash
+listenAddr: '127.0.0.1:12345'
+useMultiplePorts: false
+proxies:
+  - name: 'Burst-BHD'
+    upstreams:
+      - name: 'Burst Solo'
+        mode: solo
+        type: burst-grpc
+        url: 'your-wallet-ip:8121'
+        passphrases:
+          'yourAccountId': 'your passphrase'
+        targetDL: 86400
+        prio: 10
+      - name: 'BHD Solo'
+        isBHD: true
+        mode: solo
+        url: 'http://user:pass@your-wallet-ip:8732'
+        targetDL: 86400
+        prio: 11
+```
+---
+
 ### Multi-Chain Proxy with Burst Solo and BHD Solo
 
 ```bash
