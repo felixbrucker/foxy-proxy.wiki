@@ -3,6 +3,7 @@ The config file currently consists of these config options:
 - `proxies`: Array of proxy config objects, see below (**required**)
     - `name`: The name of the proxy, must be unique (**required**)
     - `maxScanTime`: The maximum amount of seconds each round takes to scan completely. Defaults to 30 seconds.
+    - `ignoreMinerIP`: Only use the miners name for identification, useful for Heroku deployments.
     - `upstreams`: Array of upstream config objects, see below (**required**)
       - `name`: The name of the upstream, must be unique within the proxy (**required**)
       - `url`: The upstream url, **required** for everything except hdpool
