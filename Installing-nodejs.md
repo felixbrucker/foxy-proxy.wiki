@@ -8,7 +8,7 @@
 
 ## Linux
 
-### Using nvm
+### Using nvm (Recommended)
 <details><summary>click</summary><p>
 
 1. Make sure you have `curl` installed:
@@ -52,4 +52,7 @@ curl -sL https://deb.nodesource.com/setup_10.x | sudo -E bash -
 ```
 sudo apt-get install -y nodejs
 ```
+
+3. As by default npm installs global packages into a directory where your user does not have permissions to write to you should change the global install dir as seen [here](https://docs.npmjs.com/resolving-eacces-permissions-errors-when-installing-packages-globally#manually-change-npms-default-directory).
+
 </p></details>
