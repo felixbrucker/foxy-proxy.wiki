@@ -99,6 +99,30 @@ proxies:
 ```
 ---
 
+### Multi-Chain Proxy with Burst Solo and BHD HDPool ECO
+
+```bash
+listenAddr: '127.0.0.1:12345'
+useMultiplePorts: false
+proxies:
+  - name: 'Burst-BHD'
+    upstreams:
+      - name: 'Burst Solo'
+        mode: solo
+        url: 'http://your-wallet-ip:8125'
+        passphrases:
+          'yourAccountId': 'your passphrase'
+        targetDL: 86400
+        prio: 10
+      - name: 'BHD HDPool'
+        mode: pool
+        type: 'hdpool-eco'
+        accountKey: 'your account key'
+        targetDL: 31536000
+        prio: 11
+```
+---
+
 ### Multi-Chain Proxy with Burst Pool and BHD Solo
 
 ```bash
