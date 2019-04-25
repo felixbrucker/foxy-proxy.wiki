@@ -114,7 +114,7 @@ proxies:
           'yourAccountId': 'your passphrase'
         targetDL: 86400
         prio: 10
-      - name: 'BHD HDPool'
+      - name: 'BHD HDPool ECO'
         mode: pool
         type: 'hdpool-eco'
         accountKey: 'your account key'
