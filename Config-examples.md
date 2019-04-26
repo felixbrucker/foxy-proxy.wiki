@@ -131,10 +131,10 @@ useMultiplePorts: false
 proxies:
   - name: 'Burst-BHD'
     upstreams:
-      - name: 'Burst VLP'
+      - name: 'Burstcoin Space Pool'
         mode: pool
-        url: 'http://voiplanparty.com:8124'
-        targetDL: 31536000
+        url: 'http://pool.burstcoin.space:8124'
+        targetDL: 2592000
         prio: 10
       - name: 'BHD Solo'
         isBHD: true
@@ -153,10 +153,10 @@ useMultiplePorts: false
 proxies:
   - name: 'Burst-BHD'
     upstreams:
-      - name: 'Burst VLP'
+      - name: 'Burstcoin Space Pool'
         mode: pool
-        url: 'http://voiplanparty.com:8124'
-        targetDL: 31536000
+        url: 'http://pool.burstcoin.space:8124'
+        targetDL: 2592000
         prio: 10
       - name: 'BHD HDPool'
         mode: pool
@@ -173,12 +173,12 @@ proxies:
 listenAddr: '127.0.0.1:12345'
 useMultiplePorts: false
 proxies:
-  - name: 'Burst VLP'
+  - name: 'Burstcoin Space Pool'
     upstreams:
-      - name: 'Burst VLP'
+      - name: 'Burstcoin Space Pool'
         mode: pool
-        url: 'http://voiplanparty.com:8124'
-        targetDL: 31536000
+        url: 'http://pool.burstcoin.space:8124'
+        targetDL: 2592000
         prio: 10
   - name: 'HDPool'
     upstreams:
