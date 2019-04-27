@@ -65,12 +65,8 @@ proxies:
         targetDL: 86400
         prio: 10
       - name: 'BHD HPool'
-        isBHD: true
-        mode: pool
-        url: 'https://bhd.hpool.com'
+        type: 'hpool'
         accountKey: 'your account key'
-        targetDL: 31536000
-        sendTargetDL: 31536000
         prio: 11
 ```
 ---
