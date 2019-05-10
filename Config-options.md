@@ -32,3 +32,11 @@ The config file currently consists of these config options:
 - `logLevel`: Can be one of the following values: `error`, `info`, `debug`. Defaults to `info`.
 - `logToFile`: Boolean, if set to `true` logs to `proxy.log` in the default log location (`<HOMEDIR>/.config/bhd-burst-proxy/logs`). Files are rotated once they reach 10MB and each day.
 - `logDir`: Override the default log directory with a custom one
+- `mail`: Contains config keys required for sending miner offline/recovered mails.
+  - `host`: The hostname of the smtp mail server, eg. `smtp.googlemail.com`
+  - `port`: The port to use whne sending mails, eg `465`
+  - `secure`: Boolean value wheter to use TLS/SSL or not
+  - `user`: The username/mail address to authenticate with
+  - `pass`: The password to authenticate with
+  - `mailTo`: The recipient mail address
+  - `mailFrom`: Optional config key to override the user as sender
