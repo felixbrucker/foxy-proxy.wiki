@@ -35,7 +35,7 @@ The config file currently consists of these config options:
 - `mail`: Contains config keys required for sending miner offline/recovered mails.
   - `host`: The hostname of the smtp mail server, eg. `smtp.googlemail.com`
   - `port`: The port to use whne sending mails, eg `465`
-  - `secure`: Boolean value wheter to use TLS/SSL or not
+  - `secure`: Boolean value whether to use TLS/SSL or not
   - `user`: The username/mail address to authenticate with
   - `pass`: The password to authenticate with
   - `mailTo`: The recipient mail address
