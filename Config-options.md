@@ -24,6 +24,7 @@ The config file currently consists of these config options:
       - `prio`: defines which upstream should have the higher priority when two blocks appear within the same max scan time. Defaults to 10.
       - `sendMiningSoftwareName`: When set to true send the mining software name as well on submit nonce requests.
       - `accountIdToTargetDL`: accountId -> targetDL (object), override the upstream-wide configured targetDL for specific account ids.
+      - `submitAllDeadlines`: set to true to submit all DLs received by the proxy to the upstream, even when there was a better DL already sent for that accountId.
 - `listenAddr`: a string representation of the address and port the proxy should listen on (**required**)
 - `useMultiplePorts`: set this to `true` when using blago as blago doesn't support regular urls but only an address and a port
 - `webAuth`: Remove this config option to allow any user without authenticating to access the stats
