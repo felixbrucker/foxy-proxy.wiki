@@ -4,6 +4,7 @@ The config file currently consists of these config options:
     - `name`: The name of the proxy, must be unique (**required**)
     - `maxScanTime`: The maximum amount of seconds each round takes to scan completely. Defaults to 30 seconds.
     - `ignoreMinerIP`: Only use the miners name for identification, useful for Heroku deployments.
+    - `color`: Use the defined hex string as color for this proxy's name. eg `'#e2ad58'`
     - `upstreams`: Array of upstream config objects, see below (**required**)
       - `name`: The name of the upstream, must be unique within the proxy (**required**)
       - `url`: The upstream url, **required** for everything except hdpool
@@ -25,6 +26,7 @@ The config file currently consists of these config options:
       - `sendMiningSoftwareName`: When set to true send the mining software name as well on submit nonce requests.
       - `accountIdToTargetDL`: accountId -> targetDL (object), override the upstream-wide configured targetDL for specific account ids.
       - `submitAllDeadlines`: set to true to submit all DLs received by the proxy to the upstream, even when there was a better DL already sent for that accountId.
+      - `color`: Use the defined hex string as color for this upstream's name. eg `'#e2ad58'`
 - `listenAddr`: a string representation of the address and port the proxy should listen on (**required**)
 - `useMultiplePorts`: set this to `true` when using blago as blago doesn't support regular urls but only an address and a port
 - `webAuth`: Remove this config option to allow any user without authenticating to access the stats
