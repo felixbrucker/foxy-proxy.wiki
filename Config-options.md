@@ -43,3 +43,4 @@ The config file currently consists of these config options:
   - `pass`: The password to authenticate with
   - `mailTo`: The recipient mail address
   - `mailFrom`: Optional config key to override the user as sender
+- `disableAnonymousStatistics`: Set to true to disable anonymous usage statistics.
