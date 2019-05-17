@@ -32,7 +32,11 @@ nano /home/<user>/.config/bhd-burst-proxy/config.yaml
 bhd-burst-proxy
 ```
 
-### Starting the proxy on boot
+## Updating the proxy
+
+Just run `npm update -g bhd-burst-proxy` and then restart the proxy.
+
+## Starting the proxy on boot
 
 #### Windows
 <details><summary>click</summary><p>
