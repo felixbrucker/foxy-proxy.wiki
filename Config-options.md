@@ -6,6 +6,8 @@ The config file currently consists of these config options:
     - `ignoreMinerIP`: Only use the miners name for identification, useful for Heroku deployments.
     - `color`: Use the defined hex string as color for this proxy's name. eg `'#e2ad58'`
     - `minerColor`: Use the defined hex string as color for this proxies's miner names in logs. eg `'#e2ad58'`
+    - `minerOfflineMinutes`: Report miners offline after at least this amount of minutes. Defaults to 5.
+    - `minerOfflineBlocks`: Report miners offline after at least this amount of blocks. Defaults to 2.
     - `upstreams`: Array of upstream config objects, see below (**required**)
       - `name`: The name of the upstream, must be unique within the proxy (**required**)
       - `url`: The upstream url, **required** for everything except hdpool
