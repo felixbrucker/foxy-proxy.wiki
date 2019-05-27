@@ -23,6 +23,48 @@ proxies:
 ```
 ---
 
+### Multi-Chain Proxy with Burst Pool and FoxyPool
+
+```bash
+listenAddr: '127.0.0.1:12345'
+useMultiplePorts: false
+proxies:
+  - name: 'Burst-BHD'
+    upstreams:
+      - name: 'Burstcoin Space Pool'
+        mode: pool
+        url: 'http://pool.burstcoin.space:8124'
+        targetDL: 2592000
+        prio: 10
+      - name: 'FoxyPool'
+        type: foxypool
+        payoutAddress: 'your BHD payout address'
+        prio: 11
+```
+---
+
+### Multi-Chain Proxy with Burst Pool and BHD Solo
+
+```bash
+listenAddr: '127.0.0.1:12345'
+useMultiplePorts: false
+proxies:
+  - name: 'Burst-BHD'
+    upstreams:
+      - name: 'Burstcoin Space Pool'
+        mode: pool
+        url: 'http://pool.burstcoin.space:8124'
+        targetDL: 2592000
+        prio: 10
+      - name: 'BHD Solo'
+        isBHD: true
+        mode: solo
+        url: 'http://user:pass@your-wallet-ip:8732'
+        targetDL: 86400
+        prio: 11
+```
+---
+
 ### Multi-Chain Proxy with Burst Solo and BHD Solo
 
 ```bash
@@ -43,28 +85,6 @@ proxies:
         mode: solo
         url: 'http://user:pass@your-wallet-ip:8732'
         targetDL: 86400
-        prio: 11
-```
----
-
-### Multi-Chain Proxy with Burst Solo and BHD HPool
-
-```bash
-listenAddr: '127.0.0.1:12345'
-useMultiplePorts: false
-proxies:
-  - name: 'Burst-BHD'
-    upstreams:
-      - name: 'Burst Solo'
-        mode: solo
-        url: 'http://your-wallet-ip:8125'
-        passphrases:
-          'yourAccountId': 'your passphrase'
-        targetDL: 86400
-        prio: 10
-      - name: 'BHD HPool'
-        type: 'hpool'
-        accountKey: 'your account key'
         prio: 11
 ```
 ---
@@ -117,51 +137,7 @@ proxies:
 ```
 ---
 
-### Multi-Chain Proxy with Burst Pool and BHD Solo
-
-```bash
-listenAddr: '127.0.0.1:12345'
-useMultiplePorts: false
-proxies:
-  - name: 'Burst-BHD'
-    upstreams:
-      - name: 'Burstcoin Space Pool'
-        mode: pool
-        url: 'http://pool.burstcoin.space:8124'
-        targetDL: 2592000
-        prio: 10
-      - name: 'BHD Solo'
-        isBHD: true
-        mode: solo
-        url: 'http://user:pass@your-wallet-ip:8732'
-        targetDL: 86400
-        prio: 11
-```
----
-
-### Multi-Chain Proxy with Burst Pool and BHD HDPool
-
-```bash
-listenAddr: '127.0.0.1:12345'
-useMultiplePorts: false
-proxies:
-  - name: 'Burst-BHD'
-    upstreams:
-      - name: 'Burstcoin Space Pool'
-        mode: pool
-        url: 'http://pool.burstcoin.space:8124'
-        targetDL: 2592000
-        prio: 10
-      - name: 'BHD HDPool'
-        mode: pool
-        type: 'hdpool'
-        accountKey: 'your account key'
-        targetDL: 31536000
-        prio: 11
-```
----
-
-### Independant Proxies with Burst Pool and BHD HDPool
+### Independant Proxies with Burst Pool and FoxyPool
 
 ```bash
 listenAddr: '127.0.0.1:12345'
@@ -174,12 +150,32 @@ proxies:
         url: 'http://pool.burstcoin.space:8124'
         targetDL: 2592000
         prio: 10
-  - name: 'HDPool'
+  - name: 'FoxyPool'
     upstreams:
-      - name: 'BHD HDPool'
-        mode: pool
-        type: 'hdpool'
+      - name: 'FoxyPool'
+        type: foxypool
+        payoutAddress: 'your BHD payout address'
+        prio: 11
+```
+---
+
+### Multi-Chain Proxy with Burst Solo and BHD HPool
+
+```bash
+listenAddr: '127.0.0.1:12345'
+useMultiplePorts: false
+proxies:
+  - name: 'Burst-BHD'
+    upstreams:
+      - name: 'Burst Solo'
+        mode: solo
+        url: 'http://your-wallet-ip:8125'
+        passphrases:
+          'yourAccountId': 'your passphrase'
+        targetDL: 86400
+        prio: 10
+      - name: 'BHD HPool'
+        type: 'hpool'
         accountKey: 'your account key'
-        targetDL: 31536000
         prio: 11
 ```
