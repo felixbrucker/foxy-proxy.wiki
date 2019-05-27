@@ -1,6 +1,6 @@
 Here are some `config.yaml` examples to get you started:
 
-### Multi-Chain Proxy with Burst Solo (using v2 API) and BHD Solo
+### Multi-Chain Proxy with Burst Solo (using v2 API) and FoxyPool
 
 ```bash
 listenAddr: '127.0.0.1:12345'
@@ -16,11 +16,9 @@ proxies:
           'yourAccountId': 'your passphrase'
         targetDL: 86400
         prio: 10
-      - name: 'BHD Solo'
-        isBHD: true
-        mode: solo
-        url: 'http://user:pass@your-wallet-ip:8732'
-        targetDL: 86400
+      - name: 'FoxyPool'
+        type: foxypool
+        payoutAddress: 'your BHD payout address'
         prio: 11
 ```
 ---
