@@ -27,9 +27,7 @@ when using Windows.
 nano /home/<user>/.config/foxy-proxy/config.yaml
 ```
 
-6. Don't forget to add `isInstalledGlobally: true` to the config at the bottom, so you can update the proxy through the web ui.
-
-7. When done just start the proxy again and it will pick up your config:
+6. When done just start the proxy again and it will pick up your config:
 ```
 foxy-proxy
 ```
