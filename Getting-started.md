@@ -32,6 +32,8 @@ nano /home/<user>/.config/foxy-proxy/config.yaml
 foxy-proxy
 ```
 
+7. Lastly, be sure to join the [Foxy Discord](https://discord.gg/gNHhn9y)
+
 ## Updating the proxy
 
 Just run `npm update -g foxy-proxy` and then restart the proxy.
