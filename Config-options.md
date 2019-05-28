@@ -10,6 +10,8 @@ The config file currently consists of these config options:
     - `minerOfflineBlocks`: Report miners offline after at least this amount of blocks. Defaults to 2.
     - `hideUpstreamName`: Set to true to hide the upstreams name in logs. Useful for single upstream proxies.
     - `humanizeDeadlines`: Set to true to display deadlines in the cli in a human readable format (2d 02:46:13).
+    - `dynamicDeadlineColor`: Set to true to use dynamic colors from red to green for deadlines.
+    - `dynamicDeadlineColorLimit`: Set the deadline limit from where on deadlines are considered "bad" and colored red. Defaults to 2678400 (31 days).
     - `upstreams`: Array of upstream config objects, see below (**required**)
       - `name`: The name of the upstream, must be unique within the proxy (**required**)
       - `url`: The upstream url, **required** for everything except hdpool
