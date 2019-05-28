@@ -8,6 +8,8 @@ The config file currently consists of these config options:
     - `minerColor`: Use the defined hex string as color for this proxies's miner names in logs. eg `'#e2ad58'`
     - `minerOfflineMinutes`: Report miners offline after at least this amount of minutes. Defaults to 5.
     - `minerOfflineBlocks`: Report miners offline after at least this amount of blocks. Defaults to 2.
+    - `hideUpstreamName`: Set to true to hide the upstreams name in logs. Useful for single upstream proxies.
+    - `humanizeDeadlines`: Set to true to display deadlines in the cli in a human readable format (2d 02:46:13).
     - `upstreams`: Array of upstream config objects, see below (**required**)
       - `name`: The name of the upstream, must be unique within the proxy (**required**)
       - `url`: The upstream url, **required** for everything except hdpool
