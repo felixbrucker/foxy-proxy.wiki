@@ -29,6 +29,7 @@ The config file currently consists of these config options:
       - `accountIdToUrl`: accountId -> upstream url (object), override the default upstream url based on the accountId
       - `historicalRoundsToKeep`: By default keep 720 rounds of historical stats, overwrite here
       - `minerName`: Set a custom miner name
+      - `minerAlias`: Set a custom miner alias in FoxyPool
       - `sendTargetDL`: Set a custom targetDL to send to the miners
       - `prio`: defines which upstream should have the higher priority when two blocks appear within the same max scan time. Defaults to 10.
       - `sendMiningSoftwareName`: When set to true send the mining software name as well on submit nonce requests.
