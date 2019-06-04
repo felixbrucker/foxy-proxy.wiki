@@ -63,3 +63,4 @@ The config file currently consists of these config options:
 - `disableAnonymousStatistics`: Set to true to disable anonymous usage statistics.
 - `automaticUpdates`: Set to true to enable automatic updates once a new version is detected. Works for npm and git installs.
 - `isInstalledGlobally`: Set to true if you installed the proxy globally via npm.
+- `transports`: An array of transports to use. Available options are: `http` and `socket.io`.
