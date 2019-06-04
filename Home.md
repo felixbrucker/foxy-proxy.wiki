@@ -1,4 +1,4 @@
-## Welcome to the bhd-burst-proxy wiki!
+## Welcome to the foxy-proxy wiki!
 
 ### [Getting started](https://github.com/felixbrucker/foxy-proxy/wiki/Getting-started)
 ### [Installing nodejs](https://github.com/felixbrucker/foxy-proxy/wiki/Installing-nodejs)
