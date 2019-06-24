@@ -43,6 +43,32 @@ proxies:
 ```
 ---
 
+
+### Multi-Chain Proxy with Burst Pool and FoxyPool BHD + BOOM
+
+```bash
+listenAddr: '127.0.0.1:12345'
+useMultiplePorts: false
+proxies:
+  - name: 'Burst-BHD'
+    upstreams:
+      - name: 'FoxyPool'
+        type: foxypool
+        url: 'https://boom.foxypool.cf/mining'
+        payoutAddress: 'your BOOM payout address'
+        prio: 9
+      - name: 'Burstcoin Space Pool'
+        mode: pool
+        url: 'http://pool.burstcoin.space:8124'
+        targetDL: 2592000
+        prio: 10
+      - name: 'FoxyPool'
+        type: foxypool
+        payoutAddress: 'your BHD payout address'
+        prio: 11
+```
+---
+
 ### Multi-Chain Proxy with Burst Pool and BHD Solo
 
 ```bash
