@@ -45,6 +45,7 @@ The config file currently consists of these config options:
       - `minerColor`: Use the defined hex string as color for this upstream's miner names in logs. eg `'#e2ad58'`
       - `accountColor`: Use the defined hex string as color for this upstream's accountIds in logs. eg `'#e2ad58'`
       - `deadlineColor`: Use the defined hex string as color for this upstream's deadlines in logs. eg `'#e2ad58'`
+      - `estimatedCapacityRounds`: Use a custom amount of rounds for estimated capacity calculations.
 - `listenAddr`: a string representation of the address and port the proxy should listen on (**required**)
 - `useMultiplePorts`: set this to `true` when using blago as blago doesn't support regular urls but only an address and a port
 - `webAuth`: Remove this config option to allow any user without authenticating to access the stats
