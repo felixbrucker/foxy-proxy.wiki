@@ -44,6 +44,7 @@ The config file currently consists of these config options:
       - `newBlockTargetDeadlineColor`: Use the defined hex string as color for this upstream's new block targetDeadline. eg `'#e2ad58'`
       - `minerColor`: Use the defined hex string as color for this upstream's miner names in logs. eg `'#e2ad58'`
       - `accountColor`: Use the defined hex string as color for this upstream's accountIds in logs. eg `'#e2ad58'`
+      - `accountColors`: Use the defined hex string as color per accountId for this upstream in logs. eg `'1234': '#e2ad58'`
       - `deadlineColor`: Use the defined hex string as color for this upstream's deadlines in logs. eg `'#e2ad58'`
       - `estimatedCapacityRounds`: Use a custom amount of rounds for estimated capacity calculations.
 - `listenAddr`: a string representation of the address and port the proxy should listen on (**required**)
