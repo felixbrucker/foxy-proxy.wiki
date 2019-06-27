@@ -35,7 +35,7 @@ The config file currently consists of these config options:
       - `prio`: defines which upstream should have the higher priority when two blocks appear within the same max scan time. Defaults to 10.
       - `sendMiningSoftwareName`: When set to true send the mining software name as well on submit nonce requests.
       - `accountIdToTargetDL`: accountId -> targetDL (object), override the upstream-wide configured targetDL for specific account ids.
-      - `submitAllDeadlines`: set to true to submit all DLs received by the proxy to the upstream, even when there was a better DL already sent for that accountId.
+      - `showAllDeadlines`: set to true to show all DLs received by the proxy.
       - `color`: Use the defined hex string as color for this upstream's name. eg `'#e2ad58'`
       - `newBlockLineColor`: Use the defined hex string as color for this upstream's new block lines. eg `'#e2ad58'`
       - `newBlockColor`: Use the defined hex string as color for this upstream's new block height. eg `'#e2ad58'`
