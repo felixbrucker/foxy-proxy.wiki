@@ -52,7 +52,7 @@ useMultiplePorts: false
 proxies:
   - name: 'Burst-BHD'
     upstreams:
-      - name: 'FoxyPool'
+      - name: 'FoxyPool BOOM'
         type: foxypool
         url: 'https://boom.foxypool.cf/mining'
         payoutAddress: 'your BOOM payout address'
@@ -62,7 +62,7 @@ proxies:
         url: 'http://pool.burstcoin.space:8124'
         targetDL: 2592000
         prio: 10
-      - name: 'FoxyPool'
+      - name: 'FoxyPool BHD'
         type: foxypool
         payoutAddress: 'your BHD payout address'
         prio: 11
