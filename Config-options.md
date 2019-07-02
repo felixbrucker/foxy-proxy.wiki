@@ -13,6 +13,7 @@ The config file currently consists of these config options:
     - `dynamicDeadlineColor`: Set to true to use dynamic colors from red to green for deadlines.
     - `dynamicDeadlineColorLimit`: Set the deadline limit from where on deadlines are considered "bad" and colored red. Defaults to 2678400 (31 days).
     - `disabled`: Set to true to disable the proxy.
+    - `useProfitability`: Set to true to use dynamic prios based on profitabilies of the coins.
     - `upstreams`: Array of upstream config objects, see below (**required**)
       - `name`: The name of the upstream, must be unique within the proxy (**required**)
       - `url`: The upstream url, **required** for everything except hdpool
@@ -50,6 +51,7 @@ The config file currently consists of these config options:
       - `deadlineColor`: Use the defined hex string as color for this upstream's deadlines in logs. eg `'#e2ad58'`
       - `estimatedCapacityRounds`: Use a custom amount of rounds for estimated capacity calculations.
       - `disabled`: Set to true to disable the upstream.
+      - `coin`: Required for `useProfitability`. Possible values are: `BHD`, `BURST`, `BOOM`, `DISC`.
 - `listenAddr`: a string representation of the address and port the proxy should listen on (**required**)
 - `useMultiplePorts`: set this to `true` when using blago as blago doesn't support regular urls but only an address and a port
 - `webAuth`: Remove this config option to allow any user without authenticating to access the stats
