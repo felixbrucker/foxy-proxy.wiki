@@ -32,6 +32,7 @@ The config file currently consists of these config options:
       - `minerName`: Set a custom miner name
       - `minerAlias`: Set a custom miner alias in FoxyPool
       - `sendTargetDL`: Set a custom targetDL to send to the miners
+      - `submitProbability`: Set to the desired percentage you want to submit with, eg 0.95 for 95% submits.
       - `prio`: defines which upstream should have the higher priority when two blocks appear within the same max scan time. Defaults to 10.
       - `sendMiningSoftwareName`: When set to true send the mining software name as well on submit nonce requests.
       - `accountIdToTargetDL`: accountId -> targetDL (object), override the upstream-wide configured targetDL for specific account ids.
