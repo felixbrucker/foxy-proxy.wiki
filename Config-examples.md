@@ -15,11 +15,11 @@ proxies:
         passphrases:
           'yourAccountId': 'your passphrase'
         targetDL: 86400
-        prio: 10
+        weight: 10
       - name: 'FoxyPool'
         type: foxypool
         payoutAddress: 'your BHD payout address'
-        prio: 11
+        weight: 11
 ```
 ---
 
@@ -35,11 +35,11 @@ proxies:
         mode: pool
         url: 'http://pool.burstcoin.space:8124'
         targetDL: 2592000
-        prio: 10
+        weight: 10
       - name: 'FoxyPool'
         type: foxypool
         payoutAddress: 'your BHD payout address'
-        prio: 11
+        weight: 11
 ```
 ---
 
@@ -56,16 +56,16 @@ proxies:
         type: foxypool
         url: 'https://boom.foxypool.cf/mining'
         payoutAddress: 'your BOOM payout address'
-        prio: 9
+        weight: 9
       - name: 'Burstcoin Space Pool'
         mode: pool
         url: 'http://pool.burstcoin.space:8124'
         targetDL: 2592000
-        prio: 10
+        weight: 10
       - name: 'FoxyPool BHD'
         type: foxypool
         payoutAddress: 'your BHD payout address'
-        prio: 11
+        weight: 11
 ```
 ---
 
@@ -81,13 +81,13 @@ proxies:
         mode: pool
         url: 'http://pool.burstcoin.space:8124'
         targetDL: 2592000
-        prio: 10
+        weight: 10
       - name: 'BHD Solo'
         isBHD: true
         mode: solo
         url: 'http://user:pass@your-wallet-ip:8732'
         targetDL: 86400
-        prio: 11
+        weight: 11
 ```
 ---
 
@@ -105,13 +105,13 @@ proxies:
         passphrases:
           'yourAccountId': 'your passphrase'
         targetDL: 86400
-        prio: 10
+        weight: 10
       - name: 'BHD Solo'
         isBHD: true
         mode: solo
         url: 'http://user:pass@your-wallet-ip:8732'
         targetDL: 86400
-        prio: 11
+        weight: 11
 ```
 ---
 
@@ -129,13 +129,13 @@ proxies:
         passphrases:
           'yourAccountId': 'your passphrase'
         targetDL: 86400
-        prio: 10
+        weight: 10
       - name: 'BHD HDPool'
         mode: pool
         type: 'hdpool'
         accountKey: 'your account key'
         targetDL: 31536000
-        prio: 11
+        weight: 11
 ```
 ---
 
@@ -153,13 +153,13 @@ proxies:
         passphrases:
           'yourAccountId': 'your passphrase'
         targetDL: 86400
-        prio: 10
+        weight: 10
       - name: 'BHD HDPool ECO'
         mode: pool
         type: 'hdpool-eco'
         accountKey: 'your account key'
         targetDL: 31536000
-        prio: 11
+        weight: 11
 ```
 ---
 
@@ -175,13 +175,13 @@ proxies:
         mode: pool
         url: 'http://pool.burstcoin.space:8124'
         targetDL: 2592000
-        prio: 10
+        weight: 10
   - name: 'FoxyPool'
     upstreams:
       - name: 'FoxyPool'
         type: foxypool
         payoutAddress: 'your BHD payout address'
-        prio: 11
+        weight: 11
 ```
 ---
 
@@ -199,9 +199,9 @@ proxies:
         passphrases:
           'yourAccountId': 'your passphrase'
         targetDL: 86400
-        prio: 10
+        weight: 10
       - name: 'BHD HPool'
         type: 'hpool'
         accountKey: 'your account key'
-        prio: 11
+        weight: 11
 ```
