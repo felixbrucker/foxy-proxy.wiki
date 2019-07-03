@@ -1,6 +1,34 @@
 Here are some `config.yaml` examples to get you started:
 
-### Multi-Chain Proxy with Burst Solo (using v2 API) and FoxyPool
+### Multi-Chain Proxy with FoxyPool
+
+```bash
+listenAddr: '127.0.0.1:12345'
+useMultiplePorts: false
+proxies:
+  - name: 'Burst-BHD'
+    upstreams:
+      - name: 'FoxyPool BOOM'
+        type: foxypool
+        url: 'https://boom.foxypool.cf/mining'
+        payoutAddress: 'your BOOM payout address'
+		minerAlias: 'your desired name'
+        weight: 9
+      - name: 'FoxyPool BURST'
+        type: foxypool
+        url: 'https://burst.foxypool.cf/mining'
+        payoutAddress: 'your BURST payout address'
+		minerAlias: 'your desired name'
+        weight: 10
+      - name: 'FoxyPool BHD'
+        type: foxypool
+        payoutAddress: 'your BHD payout address'
+		minerAlias: 'your desired name'
+        weight: 11
+```
+---
+
+### Multi-Chain Proxy with Burst Solo (using v2 API) and FoxyPool BHD
 
 ```bash
 listenAddr: '127.0.0.1:12345'
@@ -16,14 +44,16 @@ proxies:
           'yourAccountId': 'your passphrase'
         targetDL: 86400
         weight: 10
-      - name: 'FoxyPool'
+      - name: 'FoxyPool BHD'
         type: foxypool
         payoutAddress: 'your BHD payout address'
+		minerAlias: 'your desired name'
         weight: 11
 ```
 ---
 
-### Multi-Chain Proxy with Burst Pool and FoxyPool
+
+### Multi-Chain Proxy with Burst Pool and FoxyPool BHD
 
 ```bash
 listenAddr: '127.0.0.1:12345'
@@ -31,32 +61,6 @@ useMultiplePorts: false
 proxies:
   - name: 'Burst-BHD'
     upstreams:
-      - name: 'Burstcoin Space Pool'
-        mode: pool
-        url: 'http://pool.burstcoin.space:8124'
-        targetDL: 2592000
-        weight: 10
-      - name: 'FoxyPool'
-        type: foxypool
-        payoutAddress: 'your BHD payout address'
-        weight: 11
-```
----
-
-
-### Multi-Chain Proxy with Burst Pool and FoxyPool BHD + BOOM
-
-```bash
-listenAddr: '127.0.0.1:12345'
-useMultiplePorts: false
-proxies:
-  - name: 'Burst-BHD'
-    upstreams:
-      - name: 'FoxyPool BOOM'
-        type: foxypool
-        url: 'https://boom.foxypool.cf/mining'
-        payoutAddress: 'your BOOM payout address'
-        weight: 9
       - name: 'Burstcoin Space Pool'
         mode: pool
         url: 'http://pool.burstcoin.space:8124'
@@ -65,11 +69,12 @@ proxies:
       - name: 'FoxyPool BHD'
         type: foxypool
         payoutAddress: 'your BHD payout address'
+		minerAlias: 'your desired name'
         weight: 11
 ```
 ---
 
-### Multi-Chain Proxy with Burst Pool and BHD Solo
+### Multi-Chain Proxy with FoxyPool BURST and BHD Solo
 
 ```bash
 listenAddr: '127.0.0.1:12345'
@@ -77,10 +82,11 @@ useMultiplePorts: false
 proxies:
   - name: 'Burst-BHD'
     upstreams:
-      - name: 'Burstcoin Space Pool'
-        mode: pool
-        url: 'http://pool.burstcoin.space:8124'
-        targetDL: 2592000
+      - name: 'FoxyPool BURST'
+        type: foxypool
+        url: 'https://burst.foxypool.cf/mining'
+        payoutAddress: 'your BURST payout address'
+		minerAlias: 'your desired name'
         weight: 10
       - name: 'BHD Solo'
         isBHD: true
@@ -115,7 +121,7 @@ proxies:
 ```
 ---
 
-### Multi-Chain Proxy with Burst Solo and BHD HDPool
+### Multi-Chain Proxy with FoxyPool BURST and BHD HDPool
 
 ```bash
 listenAddr: '127.0.0.1:12345'
@@ -123,12 +129,11 @@ useMultiplePorts: false
 proxies:
   - name: 'Burst-BHD'
     upstreams:
-      - name: 'Burst Solo'
-        mode: solo
-        url: 'http://your-wallet-ip:8125'
-        passphrases:
-          'yourAccountId': 'your passphrase'
-        targetDL: 86400
+      - name: 'FoxyPool BURST'
+        type: foxypool
+        url: 'https://burst.foxypool.cf/mining'
+        payoutAddress: 'your BURST payout address'
+		minerAlias: 'your desired name'
         weight: 10
       - name: 'BHD HDPool'
         mode: pool
@@ -139,7 +144,7 @@ proxies:
 ```
 ---
 
-### Multi-Chain Proxy with Burst Solo and BHD HDPool ECO
+### Multi-Chain Proxy with FoxyPool BURST and BHD HDPool ECO
 
 ```bash
 listenAddr: '127.0.0.1:12345'
@@ -147,12 +152,11 @@ useMultiplePorts: false
 proxies:
   - name: 'Burst-BHD'
     upstreams:
-      - name: 'Burst Solo'
-        mode: solo
-        url: 'http://your-wallet-ip:8125'
-        passphrases:
-          'yourAccountId': 'your passphrase'
-        targetDL: 86400
+      - name: 'FoxyPool BURST'
+        type: foxypool
+        url: 'https://burst.foxypool.cf/mining'
+        payoutAddress: 'your BURST payout address'
+		minerAlias: 'your desired name'
         weight: 10
       - name: 'BHD HDPool ECO'
         mode: pool
@@ -163,24 +167,28 @@ proxies:
 ```
 ---
 
-### Independant Proxies with Burst Pool and FoxyPool
+### Independant Proxies with FoxyPool
 
 ```bash
 listenAddr: '127.0.0.1:12345'
 useMultiplePorts: false
 proxies:
-  - name: 'Burstcoin Space Pool'
+  - name: 'FoxyPool BURST'
+    hideUpstreamName: true
     upstreams:
-      - name: 'Burstcoin Space Pool'
-        mode: pool
-        url: 'http://pool.burstcoin.space:8124'
-        targetDL: 2592000
+      - name: 'FoxyPool BURST'
+        type: foxypool
+        url: 'https://burst.foxypool.cf/mining'
+        payoutAddress: 'your BURST payout address'
+		minerAlias: 'your desired name'
         weight: 10
-  - name: 'FoxyPool'
+  - name: 'FoxyPool BHD'
+    hideUpstreamName: true
     upstreams:
-      - name: 'FoxyPool'
+      - name: 'FoxyPool BHD'
         type: foxypool
         payoutAddress: 'your BHD payout address'
+		minerAlias: 'your desired name'
         weight: 11
 ```
 ---
