@@ -12,18 +12,18 @@ proxies:
         type: foxypool
         url: 'https://boom.foxypool.cf/mining'
         payoutAddress: 'your BOOM payout address'
-		minerAlias: 'your desired name'
+        minerAlias: 'your desired name'
         weight: 9
       - name: 'FoxyPool BURST'
         type: foxypool
         url: 'https://burst.foxypool.cf/mining'
         payoutAddress: 'your BURST payout address'
-		minerAlias: 'your desired name'
+        minerAlias: 'your desired name'
         weight: 10
       - name: 'FoxyPool BHD'
         type: foxypool
         payoutAddress: 'your BHD payout address'
-		minerAlias: 'your desired name'
+        minerAlias: 'your desired name'
         weight: 11
 ```
 ---
@@ -47,7 +47,7 @@ proxies:
       - name: 'FoxyPool BHD'
         type: foxypool
         payoutAddress: 'your BHD payout address'
-		minerAlias: 'your desired name'
+        minerAlias: 'your desired name'
         weight: 11
 ```
 ---
@@ -69,7 +69,7 @@ proxies:
       - name: 'FoxyPool BHD'
         type: foxypool
         payoutAddress: 'your BHD payout address'
-		minerAlias: 'your desired name'
+        minerAlias: 'your desired name'
         weight: 11
 ```
 ---
@@ -86,7 +86,7 @@ proxies:
         type: foxypool
         url: 'https://burst.foxypool.cf/mining'
         payoutAddress: 'your BURST payout address'
-		minerAlias: 'your desired name'
+        minerAlias: 'your desired name'
         weight: 10
       - name: 'BHD Solo'
         isBHD: true
@@ -133,7 +133,7 @@ proxies:
         type: foxypool
         url: 'https://burst.foxypool.cf/mining'
         payoutAddress: 'your BURST payout address'
-		minerAlias: 'your desired name'
+        minerAlias: 'your desired name'
         weight: 10
       - name: 'BHD HDPool'
         mode: pool
@@ -156,7 +156,7 @@ proxies:
         type: foxypool
         url: 'https://burst.foxypool.cf/mining'
         payoutAddress: 'your BURST payout address'
-		minerAlias: 'your desired name'
+        minerAlias: 'your desired name'
         weight: 10
       - name: 'BHD HDPool ECO'
         mode: pool
@@ -180,7 +180,7 @@ proxies:
         type: foxypool
         url: 'https://burst.foxypool.cf/mining'
         payoutAddress: 'your BURST payout address'
-		minerAlias: 'your desired name'
+        minerAlias: 'your desired name'
         weight: 10
   - name: 'FoxyPool BHD'
     hideUpstreamName: true
@@ -188,7 +188,7 @@ proxies:
       - name: 'FoxyPool BHD'
         type: foxypool
         payoutAddress: 'your BHD payout address'
-		minerAlias: 'your desired name'
+        minerAlias: 'your desired name'
         weight: 11
 ```
 ---
