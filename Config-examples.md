@@ -6,7 +6,7 @@ Here are some `config.yaml` examples to get you started:
 listenAddr: '127.0.0.1:12345'
 useMultiplePorts: false
 proxies:
-  - name: 'Burst-BHD'
+  - name: 'BURST-BHD-BOOM-DISC'
     upstreams:
       - name: 'FoxyPool DISC'
         type: foxypool
