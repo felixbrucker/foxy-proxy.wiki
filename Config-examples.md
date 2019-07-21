@@ -8,6 +8,13 @@ useMultiplePorts: false
 proxies:
   - name: 'Burst-BHD'
     upstreams:
+      - name: 'FoxyPool DISC'
+        type: foxypool
+        url: 'https://disc.foxypool.cf/mining'
+        payoutAddress: 'your DISC payout address'
+        minerAlias: 'your desired name'
+        coin: DISC
+        weight: 8
       - name: 'FoxyPool BOOM'
         type: foxypool
         url: 'https://boom.foxypool.cf/mining'
