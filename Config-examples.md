@@ -8,12 +8,12 @@ useMultiplePorts: false
 proxies:
   - name: 'Multi-Foxy'
     upstreams:
-      - name: 'FoxyPool DISC'
+      - name: 'FoxyPool BURST'
         type: foxypool
-        url: 'https://disc.foxypool.cf'
-        payoutAddress: 'your DISC payout address'
+        url: 'https://burst.foxypool.cf'
+        payoutAddress: 'your BURST payout address'
         accountName: 'your desired name'
-        coin: DISC
+        coin: BURST
         weight: 8
       - name: 'FoxyPool BOOM'
         type: foxypool
@@ -22,18 +22,27 @@ proxies:
         accountName: 'your desired name'
         coin: BOOM
         weight: 9
-      - name: 'FoxyPool BURST'
+      - name: 'FoxyPool LHD'
         type: foxypool
-        url: 'https://burst.foxypool.cf'
-        payoutAddress: 'your BURST payout address'
+        url: 'https://lhd.foxypool.cf'
+        payoutAddress: 'your LHD payout address'
         accountName: 'your desired name'
-        coin: BURST
         weight: 10
+        coin: LHD
+      - name: 'FoxyPool DISC'
+        type: foxypool
+        url: 'https://disc.foxypool.cf'
+        payoutAddress: 'your DISC payout address'
+        accountName: 'your desired name'
+        coin: DISC
+        weight: 11
       - name: 'FoxyPool BHD'
         type: foxypool
+        url: 'https://bhd.foxypool.cf'
         payoutAddress: 'your BHD payout address'
         accountName: 'your desired name'
-        weight: 11
+        coin: BHD
+        weight: 12
 ```
 ---
 
