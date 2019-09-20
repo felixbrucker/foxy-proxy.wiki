@@ -28,8 +28,7 @@ The config file currently consists of these config options:
       - `updateMiningInfoInterval`: Change the default 1000 msec update interval, value is in ms
       - `accountKey`: Add the supplied account key to miningInfo and nonceSubmission requests (**required** for bhd pools)
       - `payoutAddress`: Your payout address, required for FoxyPool type upstreams.
-      - `type`: Used to distinguish different upstream types. Valid values are `hdpool`, `hdpool-eco`, `hpool`, `foxypool`, `socketio` and `burst-grpc`. If the upstream is hdpool, set it to `hdpool`. If the upstream is a burst wallet with the grpc v2 api set it to `burst-grpc`.
-      - `useEcoPool`: Set to true to use the hdpool eco pool when using a hdpool upstream. You can use `hdpool-eco` as type as well to use the hdpool eco pool.
+      - `type`: Used to distinguish different upstream types. Valid values are `hpool`, `foxypool`, `socketio` and `burst-grpc`. If the upstream is a burst wallet with the grpc v2 api set it to `burst-grpc`.
       - `accountIdToUrl`: accountId -> upstream url (object), override the default upstream url based on the accountId
       - `historicalRoundsToKeep`: By default keep 720 rounds of historical stats, overwrite here
       - `minerName`: Set a custom miner name
