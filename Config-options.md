@@ -17,7 +17,7 @@ The config file currently consists of these config options:
     - `maxNumberOfChains`: Set the max number of chains that should be scanning. Can be combined with `useProfitability` to only mine the `n` most profitable chains.
     - `upstreams`: Array of upstream config objects, see below (**required**)
       - `name`: The name of the upstream, must be unique within the proxy (**required**)
-      - `url`: The upstream url, **required** for everything except hdpool
+      - `url`: The upstream url, **required**
       - `mode`: `'solo'` or `'pool'` depending on if the upstream is a pool or a solo wallet (**required**)
       - `isBHD`: Set to `true` if the upstream is a bhd solo wallet or bhd pool (**required** for bhd based upstreams)
       - `walletUrl`: Optional url of a wallet to retrieve block winner information
