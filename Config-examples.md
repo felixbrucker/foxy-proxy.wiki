@@ -8,6 +8,13 @@ useMultiplePorts: false
 proxies:
   - name: 'Multi-Foxy'
     upstreams:
+      - name: 'FoxyPool HDD'
+        type: foxypool
+        url: 'https://hdd.foxypool.cf:8443'
+        payoutAddress: 'your HDD payout address'
+        accountName: 'your desired name'
+        coin: HDD
+        weight: 7
       - name: 'FoxyPool BURST'
         type: foxypool
         url: 'https://burst.foxypool.cf'
@@ -31,7 +38,7 @@ proxies:
         coin: LHD
       - name: 'FoxyPool DISC'
         type: foxypool
-        url: 'https://disc.foxypool.cf'
+        url: 'https://disc.foxypool.cf:8443'
         payoutAddress: 'your DISC payout address'
         accountName: 'your desired name'
         coin: DISC
