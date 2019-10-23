@@ -53,6 +53,7 @@ The config file currently consists of these config options:
       - `disabled`: Set to true to disable the upstream.
       - `coin`: Required for `useProfitability` and correct block explorer links. Possible values are: `BHD`, `BURST`, `BOOM`, `DISC`, `LHD`.
       - `excludedAccountIds`: An array of accountIds to exclude when submitting to the upstream.
+      - `distributionRatio`: Your preferred distribution ratio (DR). Eg. `'50-50'` or `'100-0'`
 - `listenAddr`: a string representation of the address and port the proxy should listen on (**required**)
 - `useMultiplePorts`: set this to `true` when using blago as blago doesn't support regular urls but only an address and a port
 - `webAuth`: Remove this config option to allow any user without authenticating to access the stats
