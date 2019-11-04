@@ -14,6 +14,7 @@ The config file currently consists of these config options:
     - `dynamicDeadlineColorLimit`: Set the deadline limit from where on deadlines are considered "bad" and colored red. Defaults to 2678400 (31 days).
     - `disabled`: Set to true to disable the proxy.
     - `useProfitability`: Set to true to use dynamic prios based on profitabilities of the coins.
+    - `useEcoBlockRewards`: Set to true to enable eco block rewards for useProfitability option.
     - `maxNumberOfChains`: Set the max number of chains that should be scanning. Can be combined with `useProfitability` to only mine the `n` most profitable chains.
     - `upstreams`: Array of upstream config objects, see below (**required**)
       - `name`: The name of the upstream, must be unique within the proxy (**required**)
